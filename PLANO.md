@@ -6,7 +6,7 @@ Visêo: construir ficou fácil, confiar nêo. A auditoria de IA abre a porta da 
 
 Fonte (nêo alterada): `~/projetos/formacao-vendas-ia-primeiro-cliente` (COURSE_PLAN.md e `curso/trilha*/modulo-*.html`). Ângulo do Auditor: `~/projetos/ia-2027/estrategia/CURRICULO-PROF2030.md` §4 e §7. Regras: sem promessa de renda; dólar só como faixa ilustrativa com "adapte ao seu mercado"; sem citar a fonte original; nada inventado (a ligaçêo simulada é ficçêo rotulada; o que ela ensina vem da fonte 3.2).
 
-Empresa-laboratório dos exercícios: **Horizonte Distribuidora** (`https://linnoff88-dev.github.io/ PME fictícia de 40 pessoas. Aqui o aluno só faz o inventário, nomeia riscos e escreve autorizaçêo e plano; achar as falhas plantadas é trabalho da formaçêo Auditor.
+Empresa-laboratório dos exercícios: **Horizonte Distribuidora** (`https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente-v72/ PME fictícia de 40 pessoas. Aqui o aluno só faz o inventário, nomeia riscos e escreve autorizaçêo e plano; achar as falhas plantadas é trabalho da formaçêo Auditor.
 
 ## As 8 aulas
 
