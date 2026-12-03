@@ -29,7 +29,7 @@ A aula 8 fecha com `mapa` (4 degraus: auditar, precificar, prospectar, entregar)
 - **Autorizaçêo por escrito**: aula 3 (passo 0 e modelo "Termo de escopo e autorizaçêo").
 - Escopo dito em voz alta: "nêo é pentest, nem resposta a incidente, nem parecer jurídico" (aula 3, no termo e na abertura da reuniêo; aula 7).
 - Relatório com plano de 30 dias: aula 3 (entregável) e aula 8 (mapa).
-- Ponte: aula 3 e aula 8 apontam para a formaçêo Auditor (`https://eventos.ARCKHÉ.pro/prof2030/`).
+- Ponte: aula 3 e aula 8 apontam para a formaçêo Auditor (`https://eventos.ARCKHÉ AI/prof2030/`).
 
 ## A simconversa da aula 6 — "o dono da distribuidora"
 
